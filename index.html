@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <button onclick="goBack()">← Back</button>
+    <div>
+        <button onclick="toggleUpdate()">🔄 Update</button>
+        <button onclick="saveData()">💾 Save</button>
+    </div>
+</div>
+
+<h1 id="path">Main Page</h1>
+
+<div class="create-actions">
+    <button onclick="createFolder()">➕ Create Folder</button>
+    <button onclick="createFile()">📄 Create File</button>
+    <button class="estimation" onclick="openEstimation()">📊 Estimation</button>
+</div>
+
+<div id="folderContainer" class="folder-grid"></div>
+
+<h2>Products</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Product Name</th>
+            <th>Cost Price</th>
+            <th>Selling Price</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

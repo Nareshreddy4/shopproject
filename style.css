@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.create-actions {
+    margin: 20px 0;
+}
+
+button {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4a90e2;
+    color: white;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+button:hover {
+    background-color: #357ab7;
+}
+
+button.del {
+    background-color: #e74c3c;
+}
+
+button.add {
+    background-color: #27ae60;
+}
+
+button.estimation {
+    background-color: #f39c12;
+}
+
+.folder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.folder-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.folder-box {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.action-box {
+    width: 70px;
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #e6f0fa;
+}
+
+/* MODAL */
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 500px;
+}
+@media print {
+    button {
+        display: none;
+    }
+
+    .action-col {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    table, th, td {
+        border: 1px solid black;
+        color: black;
+    }
+}
+/* ===== SHOP HEADER ===== */
+.shop-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.shop-header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.shop-header p {
+    margin: 2px 0 0 0;
+    font-size: 16px;
+}
+
+/* ===== PRINT BILL ===== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    button {
+        display: none;
+    }
+
+    .action-col {
+        display: none;
+    }
+
+    table, th, td {
+        border: 1px solid black;
+        color: black;
+    }
+
+    /* ===== Remove input boxes when printing ===== */
+    input {
+        border: none;
+        width: auto;
+        background: transparent;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        padding: 0;
+        margin: 0;
+        font-size: inherit;
+        text-align: center;
+    }
+
+    .shop-header {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
